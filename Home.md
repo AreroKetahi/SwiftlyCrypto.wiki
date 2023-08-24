@@ -1,1 +1,3 @@
-Welcome to the SwiftlyCrypto wiki!
+# SwiftlyCrypto documentation.
+
+A non-abstract Swift encryption library.
