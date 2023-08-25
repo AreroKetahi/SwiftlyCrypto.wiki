@@ -10,7 +10,7 @@ struct RSAPrivateKey
 
 ### Initializers
 
-`init(fromDER: Data)`
+[`init(fromDER: Data)`](https://github.com/AreroKetahi/SwiftlyCrypto/wiki/RSAPrivateKey-init(fromDER:))
 
 `init(fromPKCS1: String)`
 
