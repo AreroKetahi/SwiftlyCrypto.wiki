@@ -18,7 +18,7 @@ SwiftlyCrypto is repackaged from soyersoyer's SwCrypt. For more information, see
 
 RSA Asymmetric Encryption
 
-### [`struct RSAPrivateKey`]()
+### [`struct RSAPrivateKey`](https://github.com/AreroKetahi/SwiftlyCrypto/wiki/struct-RSAPrivateKey)
 
 RSA Private Key
 
