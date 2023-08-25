@@ -14,7 +14,7 @@ SwiftlyCrypto is repackaged from soyersoyer's SwCrypt. For more information, see
 
 ## RSA
 
-### [`class RSA`]()
+### [`class RSA`](https://github.com/AreroKetahi/SwiftlyCrypto/wiki/class-RSA)
 
 RSA Asymmetric Encryption
 
