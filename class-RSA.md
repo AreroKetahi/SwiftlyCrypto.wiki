@@ -10,4 +10,4 @@ final class RSA
 
 ### Functions
 
-[`func generateKeyPair(Int) -> (RSAPrivateKey, RSAPublicKey)`]()
+[`func generateKeyPair(Int) -> (RSAPrivateKey, RSAPublicKey)`](https://github.com/AreroKetahi/SwiftlyCrypto/wiki/class%E2%80%90RSA-generateKeyPair(_:))
